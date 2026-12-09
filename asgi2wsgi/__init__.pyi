@@ -1,6 +1,7 @@
 import queue
 import sys
-from typing import Any, Awaitable, Callable, MutableMapping
+from collections.abc import Awaitable, Callable, MutableMapping
+from typing import Any
 
 type WSGIEnviron = dict[str, Any]
 type StartQueue = queue.SimpleQueue[tuple[str, list[tuple[str, str]]]]
